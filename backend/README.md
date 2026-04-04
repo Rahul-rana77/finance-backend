@@ -192,3 +192,20 @@ Upon successfully creating a record, the API will return the following JSON resp
   - **createdAt**: The timestamp when the record was created.
   - **updatedAt**: The timestamp when the record was last updated.
   - **__v**: The version key of the record.
+
+## Sample Output for Record Summary
+
+To get the insights of the expenses send a GET request to `/record/summary` endpoint (Make sure that you are logged In as an Admin or Analyst)
+
+```json
+{
+    "totalIncome": 14000,
+    "totalExpense": 11410,
+    "balance": 2590,
+    "categoryTotals": {
+        "undefined": 14000,
+        "rent": 4855,
+        "food": 6555
+    }
+}
+```
